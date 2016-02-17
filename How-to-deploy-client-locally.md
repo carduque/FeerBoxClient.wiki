@@ -1,4 +1,4 @@
-cd /opt/FeerBoxClient/FeerBoxClient/ 
+cd /opt/FeerBoxClient/FeerBoxClient/  
 A 
 sudo git fetch  
 sudo git reset --hard  
