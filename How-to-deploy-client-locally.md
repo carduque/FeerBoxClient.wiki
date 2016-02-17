@@ -12,4 +12,5 @@ sudo mvn install
 sudo cp src/main/resources/config.properties target/classes/   
 sudo nano target/classes/config.properties  
 
-sudo reboot
+sudo reboot  
+sudo chmod 777 /opt/pi4j/examples/feerbox2.db  
