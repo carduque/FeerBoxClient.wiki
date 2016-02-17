@@ -8,7 +8,7 @@ sudo git reset --hard origin/master
 
 sudo mvn clean  
 sudo mvn install    
-#copy new libs from pom.xml from /root/.m2/repository to /opt/pi4j/lib
+//copy new libs from pom.xml from /root/.m2/repository to /opt/pi4j/lib  
 sudo cp src/main/resources/config.properties target/classes/   
 sudo nano target/classes/config.properties  
 
