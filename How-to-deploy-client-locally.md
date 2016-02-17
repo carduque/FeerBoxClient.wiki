@@ -10,3 +10,4 @@ sudo mvn install
 sudo cp src/main/resources/config.properties target/classes/   
 sudo nano target/classes/config.properties  
 
+sudo reboot
