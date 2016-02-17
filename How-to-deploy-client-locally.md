@@ -6,7 +6,7 @@ B
 sudo git fetch origin  
 sudo git reset --hard origin/master  
 
-sudo mvn install  
+sudo mvn package  
 sudo cp src/main/resources/config.properties target/classes/   
 sudo nano target/classes/config.properties  
 
