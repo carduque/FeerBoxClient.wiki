@@ -1,8 +1,5 @@
 cd /opt/FeerBoxClient/FeerBoxClient/  
-A 
-sudo git fetch  
-sudo git reset --hard  
-B
+
 sudo git fetch origin  
 sudo git reset --hard origin/master  
 
