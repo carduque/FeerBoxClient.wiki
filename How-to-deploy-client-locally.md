@@ -4,7 +4,7 @@ sudo git fetch origin
 sudo git reset --hard origin/master  
 
 sudo mvn clean  
-sudo mvn install    
+sudo mvn install -Dmaven.test.skip=true      
 
 sudo mvn clean install
 
