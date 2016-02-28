@@ -17,6 +17,7 @@ sudo chmod 777 /opt/pi4j/examples/feerbox2.db
 
 ## Kismet
 sudo apt-get install libncurses-dev  
+sudo apt-get install libpcap-dev  
 wget http://www.kismetwireless.net/code/kismet-2016-01-R1.tar.xz  
 tar xf kismet-2016-01-R1.tar.xz  
 cd kismet-2016-01-R1.tar.xz  
