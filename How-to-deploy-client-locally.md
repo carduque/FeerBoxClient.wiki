@@ -25,3 +25,12 @@ tar xf kismet-2016-01-R1.tar.xz
 cd kismet-2016-01-R1.tar.xz  
 sudo ./configure  
 sudo make install  
+
+## Kismet 2013
+sudo wget http://www.kismetwireless.net/code/kismet-2013-03-R1b.tar.gz  
+sudo apt-get install screen ncurses-dev libpcap-dev tcpdump libnl-dev wireshark  
+tar xfvz kismet-2013-03-R1b.tar.gz   
+cd kismet-2013-03-R1b   
+./configure   
+make   
+sudo make install suidinstall  
