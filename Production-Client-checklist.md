@@ -5,4 +5,4 @@
 * check time stored in DB from answers
 * check code version
 * check wifi spot
-* 
+* terminal is updating status
