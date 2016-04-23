@@ -1,3 +1,7 @@
+1.2.6
+* Reboot button
+* alive_lights false by default
+
 1.2.5
 * Added timeout on trying connection on startup
 
