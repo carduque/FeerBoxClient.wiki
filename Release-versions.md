@@ -1,3 +1,6 @@
+1.2.7
+* Always saving answer locally, threat will answer on internet
+
 1.2.6
 * Reboot button
 * alive_lights false by default
