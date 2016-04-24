@@ -1,6 +1,7 @@
 1.2.7
 * Always saving answer locally, threat will answer on internet
 * Send time in JSon in Spain timezone
+* Status every 60 min
 
 1.2.6
 * Reboot button
