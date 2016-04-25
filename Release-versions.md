@@ -1,3 +1,6 @@
+1.2.8
+* Fixed bug about multiple button
+
 1.2.7
 * Always saving answer locally, threat will answer on internet
 * Send time in JSon in Spain timezone
