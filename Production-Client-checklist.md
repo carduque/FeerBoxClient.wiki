@@ -6,4 +6,5 @@
 * check time stored in DB from answers
 * check code version
 * check wifi spot
+`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 * terminal is updating status
