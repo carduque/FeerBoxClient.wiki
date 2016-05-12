@@ -1,6 +1,7 @@
 1.2.9
 * wireless power off
 * Save status locally
+* wireless for public thethering
 
 1.2.8
 * Fixed bug about multiple button
