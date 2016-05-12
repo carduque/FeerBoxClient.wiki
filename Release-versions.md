@@ -1,3 +1,7 @@
+1.2.9
+* wireless power off
+* Save status locally
+
 1.2.8
 * Fixed bug about multiple button
 
