@@ -4,6 +4,7 @@
 * wireless for public thethering
 * Upgrade SO
 * store MICROSECONDS locally and sending to Server
+* RTC support
 
 1.2.8
 * Fixed bug about multiple button
