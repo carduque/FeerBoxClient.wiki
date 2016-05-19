@@ -10,5 +10,5 @@
 * terminal is updating status
 * delete feerbox2.db: clean-db.sh
 * Update hardware clock: 
-** sudo ntpd -gq
-** sudo hwclock -w
+** sudo ntpd -gq  
+** sudo hwclock -w  
