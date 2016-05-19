@@ -3,7 +3,8 @@
 * Test 5 buttons
 * Check /opt/FeerBoxClient/FeerBoxClient/target/classes/log.txt
 * check time on client
-* check time stored in DB from answers
+* check time stored in DB from answers  
+**  sqlite3 /opt/pi4j/examples/feerbox2.db "select * from Answers limit 5;"
 * check code version
 * check wifi spot
 `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
