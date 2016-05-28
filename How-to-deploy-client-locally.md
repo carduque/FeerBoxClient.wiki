@@ -16,7 +16,14 @@ sudo chmod 777 /opt/pi4j/examples/feerbox2.db
 sudo apt-get update  
 sudo apt-get dist-upgrade  
 
+## HW CLOCK
+sudo nano /etc/modules
+adding this modules
+' i2c-bcm2708
+i2c-dev
+rtc-ds1307 '
 
+sudo apt-get install i2c-tools  
 ## Kismet
 sudo apt-get install libncurses-dev  
 sudo apt-get install libpcap-dev  
