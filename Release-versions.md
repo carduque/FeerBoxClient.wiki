@@ -1,3 +1,6 @@
+1.2.10
+* Wifi Reconnect on drop  
+
 1.2.9
 * wireless power off
 * Save status locally
