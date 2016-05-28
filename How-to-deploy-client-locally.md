@@ -12,6 +12,13 @@ sudo nano target/classes/config.properties
 sudo reboot  
 sudo chmod 777 /opt/pi4j/examples/feerbox2.db  
 
+## Reconnect wifi
+cd /etc/ifplugd/action.d/  
+sudo mv ifupdown ifupdown.original  
+sudo cp /etc/wpa_supplicant/ifupdown.sh ./ifupdown  
+sudo reboot
+
+
 ## Update & Upgrade Raspbian
 sudo apt-get update  
 sudo apt-get dist-upgrade  
