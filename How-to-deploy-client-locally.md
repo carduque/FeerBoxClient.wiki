@@ -30,7 +30,9 @@ adding this modules
 i2c-dev
 rtc-ds1307 '
 
-sudo modprobe i2c-bcm2708
+sudo modprobe i2c-bcm2708  
+
+http://raspmer.blogspot.com.es/2015/07/how-to-use-ds3231-i2c-real-time-clock.html  
   
 ## Kismet
 sudo apt-get install libncurses-dev  
