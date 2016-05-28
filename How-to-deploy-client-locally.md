@@ -23,7 +23,8 @@ adding this modules
 i2c-dev
 rtc-ds1307 '
 
-sudo apt-get install i2c-tools  
+sudo modprobe i2c-bcm2708
+  
 ## Kismet
 sudo apt-get install libncurses-dev  
 sudo apt-get install libpcap-dev  
