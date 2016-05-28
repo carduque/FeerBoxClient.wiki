@@ -33,6 +33,7 @@ rtc-ds1307 '
 sudo modprobe i2c-bcm2708  
 
 http://raspmer.blogspot.com.es/2015/07/how-to-use-ds3231-i2c-real-time-clock.html  
+https://trick77.com/adding-ds3231-real-time-clock-raspberry-pi-3/  
   
 ## Kismet
 sudo apt-get install libncurses-dev  
