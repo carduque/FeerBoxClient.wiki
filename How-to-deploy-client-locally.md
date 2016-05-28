@@ -12,6 +12,11 @@ sudo nano target/classes/config.properties
 sudo reboot  
 sudo chmod 777 /opt/pi4j/examples/feerbox2.db  
 
+## Update & Upgrade Raspbian
+sudo apt-get update  
+sudo apt-get dist-upgrade  
+
+
 ## Kismet
 sudo apt-get install libncurses-dev  
 sudo apt-get install libpcap-dev  
