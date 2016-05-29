@@ -13,3 +13,4 @@
 * Update hardware clock:  
 ** sudo ntpd -gq  
 ** sudo hwclock -w  
+* Delete old feerbox.log  
