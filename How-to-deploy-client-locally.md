@@ -24,16 +24,21 @@ sudo apt-get update
 sudo apt-get dist-upgrade  
 
 ## HW CLOCK
-sudo nano /etc/modules
-adding this modules
-' i2c-bcm2708
-i2c-dev
-rtc-ds1307 '
+sudo nano /etc/modules  
+adding this modules:
+snd-bcm2835  
+i2c-bcm2835  
+i2c-dev  
+rtc-ds1307  
 
-sudo modprobe i2c-bcm2708  
+sudo nano /boot/config.txt  
+dtparam=i2c1=on  
+dtparam=i2c_arm=on  
 
-http://raspmer.blogspot.com.es/2015/07/how-to-use-ds3231-i2c-real-time-clock.html  
-https://trick77.com/adding-ds3231-real-time-clock-raspberry-pi-3/  
+sudo nano /etc/rc.local  
+echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device  
+sudo hwclock -s  
+date  
   
 ## Kismet
 sudo apt-get install libncurses-dev  
