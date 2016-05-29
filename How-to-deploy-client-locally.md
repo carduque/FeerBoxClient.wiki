@@ -35,10 +35,9 @@ sudo nano /boot/config.txt
 dtparam=i2c1=on  
 dtparam=i2c_arm=on  
 
-sudo nano /etc/rc.local  
+sudo nano /opt/pi4j/examples/feerbox-start.sh 
 echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device  
 sudo hwclock -s  
-date  
   
 ## Kismet
 sudo apt-get install libncurses-dev  
