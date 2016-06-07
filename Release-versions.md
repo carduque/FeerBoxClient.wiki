@@ -2,6 +2,7 @@
 * Wifi Reconnect on drop  
 * log4j
 * Force send status when internet connection
+* Dynamic status interval
 
 1.2.9
 * wireless power off
