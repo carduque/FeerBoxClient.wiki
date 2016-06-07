@@ -1,7 +1,7 @@
 * Check config file
 `sudo nano /opt/FeerBoxClient/FeerBoxClient/target/classes/config.properties`
 * Test 5 buttons
-* Check /opt/FeerBoxClient/FeerBoxClient/target/classes/log.txt
+* Check /opt/FeerBoxClient/FeerBoxClient/target/classes/feerbox-client.log
 * check time on client
 * check time stored in DB from answers  
 **  sqlite3 /opt/pi4j/examples/feerbox2.db "select * from Answers order by id desc limit 5;"
