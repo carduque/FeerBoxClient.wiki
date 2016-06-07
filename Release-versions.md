@@ -4,6 +4,7 @@
 * Force send status when internet connection
 * Dynamic status interval
 * log4j on DB
+* closing streams and disconnect on URLConnection
 
 1.2.9
 * wireless power off
