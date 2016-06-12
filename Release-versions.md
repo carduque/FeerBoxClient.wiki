@@ -6,6 +6,7 @@
 * log4j on DB
 * closing streams and disconnect on URLConnection
 * NFC Reader polling
+* tethering lights
 
 1.2.9
 * wireless power off
