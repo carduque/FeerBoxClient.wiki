@@ -2,37 +2,37 @@
 ** el pincho de abajo y el corto con cable hembra en la punta
 ** el pincho de enfrente y el lado largo con cable macho en la punta
 
-1. Unir los botones
+2. Unir los botones
 ** Todos los pinchos de enfrente con un cable hembra en la punta
 **  Todos los pinchos del lado largo con un cable hembra en la punta
 
-1. Numerar los botones del 1 al 5
+3. Numerar los botones del 1 al 5
 
-1. Conectar a la raspberry el botón 1
+4. Conectar a la raspberry el botón 1
 ** el pincho de abajo al pin 17
 ** el pincho corto al pin 27
 
-1. Conectar a la raspberry el botón 2
+5. Conectar a la raspberry el botón 2
 ** el pincho de abajo al pin 5
 ** el pincho corto al pin 6
 
-1. Conectar a la raspberry el botón 3
+6. Conectar a la raspberry el botón 3
 ** el pincho de abajo al pin 19
 ** el pincho corto al pin 26
 
-1. Conectar a la raspberry el botón 4
+7. Conectar a la raspberry el botón 4
 ** el pincho de abajo al pin 18
 ** el pincho corto al pin 23
 
-1. Conectar a la raspberry el botón 5
+8. Conectar a la raspberry el botón 5
 ** el pincho de abajo al pin 16
 ** el pincho corto al pin 20
 
-1. Conectar los pinchos cortos a GND
-1. Conectar los pinchos de enfrente a 3.3V
-1. Poner la tarjeta SD
-1. Conectar la raspberry a la corriente
-1. Esperar 2 minutos que la raspberry aranque
-1. Test de botones:
+9. Conectar los pinchos cortos a GND
+10. Conectar los pinchos de enfrente a 3.3V
+11. Poner la tarjeta SD
+12. Conectar la raspberry a la corriente
+13. Esperar 2 minutos que la raspberry aranque
+14. Test de botones:
 ** Apretando el botón amarillo se enciende la luz
 ** Si falla, girar la luz, si falla, comprbar soldaduras y conexiones
