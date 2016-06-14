@@ -1,3 +1,6 @@
+1.2.11
+* 
+
 1.2.10
 * Wifi Reconnect on drop  
 * log4j
@@ -7,6 +10,7 @@
 * closing streams and disconnect on URLConnection
 * NFC Reader polling
 * tethering lights
+* Command Executor (partial)
 
 1.2.9
 * wireless power off
