@@ -1,5 +1,5 @@
-1.2.11
-* 
+1.3.0
+* Remotly command executor
 
 1.2.10
 * Wifi Reconnect on drop  
