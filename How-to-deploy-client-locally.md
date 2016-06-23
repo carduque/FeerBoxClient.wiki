@@ -18,6 +18,8 @@ java version "1.7.0_101"
 OpenJDK Runtime Environment (IcedTea 2.6.6) (7u101-2.6.6-2~deb7u1+rpi1)  
 OpenJDK Zero VM (build 24.95-b01, interpreted mode)  
 
+old one was:  /usr/lib/jvm/java-7-openjdk-armhf/bin/javac  
+
 http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html
 
 ## Reconnect wifi
