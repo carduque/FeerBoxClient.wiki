@@ -12,10 +12,8 @@ sudo nano target/classes/config.properties
 sudo reboot  
 sudo chmod 777 /opt/pi4j/examples/feerbox2.db  
 
-## LCD
-...
-sudo java -cp diozero-0.7.jar:tinylog.jar:pi4j-core-1.1-SNAPSHOT.jar:diozero-provider-pi4j-0.7.jar:. -Dcom.diozero.devicefactory=com.diozero.internal.provider.pi4j.Pi4jDeviceFactory LCDTest3
-...
+## LCD  
+`sudo java -cp diozero-0.7.jar:tinylog.jar:pi4j-core-1.1-SNAPSHOT.jar:diozero-provider-pi4j-0.7.jar:. -Dcom.diozero.devicefactory=com.diozero.internal.provider.pi4j.Pi4jDeviceFactory LCDTest3  `
 
 ## Upgrade Java to JDK8
 pi@raspberrypi ~ $ java -version  
