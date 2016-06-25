@@ -15,6 +15,11 @@ sudo chmod 777 /opt/pi4j/examples/feerbox2.db
 ## LCD  
 `sudo java -cp diozero-0.7.jar:tinylog.jar:pi4j-core-1.1-SNAPSHOT.jar:diozero-provider-pi4j-0.7.jar:. -Dcom.diozero.devicefactory=com.diozero.internal.provider.pi4j.Pi4jDeviceFactory LCDTest3  `
 
+mvn install:install-file -Dfile=diozero-provider-pi4j-0.8-SNAPSHOT.jar -DgroupId=com.diozero -DartifactId=diozero-provider-pi4j -Dversion=0.8-SNAPSHOT -Dpackaging=jar
+
+mvn install:install-file -Dfile=diozero-core-0.8-SNAPSHOT.jar -DgroupId=com.diozero -DartifactId=diozero -Dversion=0.8-SNAPSHOT -Dpackaging=jar
+
+
 ## Upgrade Java to JDK8
 pi@raspberrypi ~ $ java -version  
 java version "1.7.0_101"  
