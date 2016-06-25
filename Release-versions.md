@@ -1,6 +1,7 @@
 1.3.0
 * Remotly command executor
 * Autocommit true
+* LCD
 
 1.2.10
 * Wifi Reconnect on drop  
