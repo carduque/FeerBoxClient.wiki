@@ -30,6 +30,9 @@ old one was:  /usr/lib/jvm/java-7-openjdk-armhf/bin/javac
 
 http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html
 
+sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk-8-oracle-arm-vfp-hflt/bin/javac 1  
+
+
 ## Reconnect wifi
 cd /etc/ifplugd/action.d/  
 sudo mv ifupdown ifupdown.original  
