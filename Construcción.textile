@@ -36,3 +36,11 @@
 14. Test de botones:
 ** Apretando el botón amarillo se enciende la luz
 ** Si falla, girar la luz, si falla, comprbar soldaduras y conexiones
+
+15. Hacer agujeros caja:
+** Agujero botón 1: a un cm2 del cuadrado interior caja.
+** Agujero botón 5: a 2 cm2 del cuadrado interior de la caja
+** trazar una linea de un agujero al otro
+** Dividir la linea trazada en 4 y marcar la posición de los otros 3 botones
+** Hacer agujeros primero con una broca pequeña para marcar los 5 botones
+** Hacer agujeros con la broca de agujeros.
