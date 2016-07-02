@@ -1,4 +1,5 @@
 1.3.0
+* CleaningService
 * Remotly command executor
 * Autocommit true
 * LCD
