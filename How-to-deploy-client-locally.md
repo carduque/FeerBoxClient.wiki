@@ -3,7 +3,7 @@ cd /opt/FeerBoxClient/FeerBoxClient/
 sudo git fetch origin  
 sudo git reset --hard origin/master  
 
-sudo mvn clean install -Dmaven.test.skip=true      
+sudo mvn clean install -Dmaven.test.skip=true -Dparam=default     
 
 //copy new libs from pom.xml from /root/.m2/repository to /opt/pi4j/lib  
 sudo cp src/main/resources/config.properties target/classes/   
