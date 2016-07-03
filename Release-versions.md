@@ -4,6 +4,7 @@
 * Autocommit true
 * LCD
 * Configurations by environment
+* at command
 
 1.2.10
 * Wifi Reconnect on drop  
