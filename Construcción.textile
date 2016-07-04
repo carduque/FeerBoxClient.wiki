@@ -44,3 +44,12 @@
 ** Dividir la linea trazada en 4 y marcar la posición de los otros 3 botones
 ** Hacer agujeros primero con una broca pequeña para marcar los 5 botones
 ** Hacer agujeros con la broca de agujeros.
+
+16. Hacer agujero en el lateral para sacar cable de la luz
+17. Hacer agujeros detrás para ventilación
+18. Poner caras a los botones
+19. Poner los botones en la caja, rectos.
+20. Poner el led en la estructura del botón
+21. sujetar la raspberry a la caja con dos tornillos
+22. Enchufar el cable de la luz de la raspberry
+23. cerrar la caja y probar que todo va bien.
