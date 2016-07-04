@@ -1,6 +1,6 @@
 1. Soldar 4 cables a cada botón
 ** el pincho de abajo y el corto con cable hembra en la punta
-** el pincho de enfrente y el lado largo con cable macho en la punta
+** el pincho de enfrente y el lado largo con cable macho en la punta (si hay dos pinchos de enfrente siempre es el de abajo)
 
 2. Unir los botones
 ** Todos los pinchos de enfrente con un cable hembra en la punta
