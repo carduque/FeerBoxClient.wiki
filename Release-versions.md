@@ -5,6 +5,7 @@
 * LCD
 * Configurations by environment
 * at command
+* Check remote commands when get internet access
 
 1.2.10
 * Wifi Reconnect on drop  
