@@ -28,7 +28,7 @@
 ** el pincho de abajo al pin 16
 ** el pincho corto al pin 20
 
-9. Conectar los pinchos cortos a GND
+9. Conectar los pinchos largos a GND
 10. Conectar los pinchos de enfrente a 3.3V
 11. Poner la tarjeta SD
 12. Conectar la raspberry a la corriente
