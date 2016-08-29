@@ -1,3 +1,6 @@
+1.3.1
+* NFC remote synchronization
+
 1.3.0
 * CleaningService
 * Remotly command executor
