@@ -59,3 +59,7 @@ sudo nano /etc/init.d/feerbox.sh
 
 # Real steps
 1. Write image raspbian Jessie 4.4 to device
+2. Update wpa_supplicant.conf to add wifi networks
+3. sudo apt-get update
+4. sudo apt-get dist-upgrade
+5. 
