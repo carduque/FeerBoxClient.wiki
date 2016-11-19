@@ -12,6 +12,27 @@ sudo nano /etc/rc.local
 `exit 0`
 
 7. FeerboxStart at booting time
+sudo nano /etc/init.d/feerbox.sh
+
+`#!/bin/bash`
+`# MyApp`
+`#`
+`# description: bla bla`
+
+`case  in`
+    `start)`
+        `/bin/bash /opt/pi4j/examples/feerbox-start.sh`
+    `;;`
+    `stop)`
+        `/bin/bash /opt/pi4j/examples/feerbox-stop.sh`
+    `;;`
+    `restart)`
+        `/bin/bash /opt/pi4j/examples/feerbox-stop.sh`
+        `/bin/bash /opt/pi4j/examples/feerbox-start.sh`
+    `;;`
+`esac`
+`exit 0`
+
 
 # Real steps
 1. Write image raspbian Jessie 4.4 to device
