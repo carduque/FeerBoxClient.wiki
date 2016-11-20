@@ -1,6 +1,8 @@
 # Things needs to be installed
 1. Configure wifi  
-sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf  
+(tabs are a must)
+sudo nao /etc/network/interfaces  
 
 2. Java  
 
