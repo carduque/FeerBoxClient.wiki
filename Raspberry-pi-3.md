@@ -64,4 +64,23 @@ sudo nano /etc/init.d/feerbox.sh
 2. Update wpa_supplicant.conf to add wifi networks
 3. sudo apt-get update
 4. sudo apt-get dist-upgrade
-5. 
+5. java -version
+`java version "1.8.0_65"`
+`Java(TM) SE Runtime Environment (build 1.8.0_65-b17)`
+`Java HotSpot(TM) Client VM (build 25.65-b01, mixed mode)`
+
+6. sudo apt-get install maven  
+`Apache Maven 3.0.5`
+`Maven home: /usr/share/maven`
+`Java version: 1.8.0_65, vendor: Oracle Corporation`
+`Java home: /usr/lib/jvm/jdk-8-oracle-arm32-vfp-hflt/jre`
+`Default locale: en_GB, platform encoding: UTF-8`
+`OS name: "linux", version: "4.4.32-v7+", arch: "arm", family: "unix"`
+
+7. Git already installed
+`git version 2.1.4`
+
+8. sudo apt-get install sqlite3
+`3.8.7.1 2014-10-29 13:59:56 3b7b72c4685aa5cf5e675c2c47ebec10d9704221`
+
+9. 
