@@ -6,7 +6,7 @@ update_config=1
 
 network={
         ssid="MOVISTAR_D2A0"
-        psk="34J7runMU37w9Csuu4uu"
+        psk="password"
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
@@ -15,7 +15,7 @@ network={
 
 network={
         ssid="feerbox-wifi"
-        psk="GrauDuque2015"
+        psk="password"
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
@@ -24,7 +24,7 @@ network={
 
 network={
         ssid="feerbox.com"
-        psk="SendData"
+        psk="password"
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
