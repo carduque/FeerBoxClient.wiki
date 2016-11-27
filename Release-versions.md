@@ -1,5 +1,6 @@
 1.3.1
 * NFC remote synchronization
+* Sleep on rc.local
 * MAC detection
 
 1.3.0
