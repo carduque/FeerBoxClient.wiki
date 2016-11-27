@@ -2,6 +2,7 @@
 * NFC remote synchronization
 * Sleep on rc.local
 * MAC detection
+* Save status locally even if error
 
 1.3.0
 * CleaningService
