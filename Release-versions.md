@@ -3,6 +3,7 @@
 * Sleep on rc.local
 * MAC detection
 * Save status locally even if error
+* Check interval between Statuses
 
 1.3.0
 * CleaningService
