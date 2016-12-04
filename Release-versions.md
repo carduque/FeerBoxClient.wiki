@@ -4,6 +4,7 @@
 * MAC detection
 * Save status locally even if error
 * Check interval between Statuses
+* Order of upload answers: order by ID ASC
 
 1.3.0
 * CleaningService
