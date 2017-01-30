@@ -1,3 +1,9 @@
+1.3.2
+* Closing first connection
+* Closing status connection
+* NFCReader: not show uknown NFC cards
+* NFCReader: Skip Cards with less than one minute difference
+
 1.3.1
 * NFC remote synchronization
 * Sleep on rc.local
