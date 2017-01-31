@@ -83,4 +83,4 @@ sudo nano /etc/init.d/feerbox.sh
 8. sudo apt-get install sqlite3
 `3.8.7.1 2014-10-29 13:59:56 3b7b72c4685aa5cf5e675c2c47ebec10d9704221`
 
-9. 
+9. sudo apt-get install dnsmasq hostapd
