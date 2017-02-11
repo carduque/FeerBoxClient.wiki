@@ -1,3 +1,8 @@
+
+apt-get remove ntp
+
+
+Not working:
 * Check time status
 
 timedatectl status
