@@ -3,6 +3,8 @@
 * Closing status connection
 * NFCReader: not show uknown NFC cards
 * NFCReader: Skip Cards with less than one minute difference
+* debug to error on catch blocks
+* Surround all registers with try/catch blocks
 
 1.3.1
 * NFC remote synchronization
