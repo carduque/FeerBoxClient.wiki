@@ -1,10 +1,11 @@
 1.3.2
 * Closing first connection
 * Closing status connection
-* NFCReader: not show uknown NFC cards
+* NFCReader: Parameter to show or not to show uknown NFC cards
 * NFCReader: Skip Cards with less than one minute difference
 * debug to error on catch blocks
 * Surround all registers with try/catch blocks
+* Send NFC Reference instead of Name+Surname
 
 1.3.1
 * NFC remote synchronization
