@@ -99,4 +99,8 @@ sudo nano /etc/init.d/feerbox.sh
 
 17. sudo sqlite3 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db ""
 
+17. If step above don't work create one tabla manually 
+
 18. sudo chmod 777 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db
+
+19. sudo chmod 777 /opt/FeerBoxClient/FeerBoxClient/db
