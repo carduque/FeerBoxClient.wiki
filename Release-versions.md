@@ -3,6 +3,7 @@
 * Upgraded pi4j and diozero libraries
 * Start Client by maven
 * Upgraded sqlite3 jdbc driver
+* debounce to 1 sec
 
 
 1.3.2
