@@ -92,3 +92,7 @@ sudo nano /etc/init.d/feerbox.sh
 12. sudo chmod 777 *
 
 13. ./deploy-feerbox.sh
+
+15. sudo mkdir /opt/FeerBoxClient/FeerBoxClient/logs
+
+16. sudo mkdir /opt/FeerBoxClient/FeerBoxClient/db
