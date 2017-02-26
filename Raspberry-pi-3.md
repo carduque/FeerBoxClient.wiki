@@ -104,3 +104,5 @@ sudo nano /etc/init.d/feerbox.sh
 18. sudo chmod 777 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db
 
 19. sudo chmod 777 /opt/FeerBoxClient/FeerBoxClient/db
+
+20. http://www.stuffaboutcode.com/2012/06/raspberry-pi-run-program-at-start-up.html
