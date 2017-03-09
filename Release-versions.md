@@ -3,7 +3,8 @@
 * Upgraded pi4j and diozero libraries
 * Start Client by maven
 * Upgraded sqlite3 jdbc driver
-* debounce to 1 sec
+* debounce to 0,7 sec
+* Poll for commands always at start even command register is disabled. Execute just one next command pending.
 
 
 1.3.2
