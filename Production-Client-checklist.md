@@ -18,3 +18,4 @@
 ** sudo hwclock -w  
 * Delete old feerbox.log  
 * Delete macs.log
+* tail /var/log/syslog -n 50
