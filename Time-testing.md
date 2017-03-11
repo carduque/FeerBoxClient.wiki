@@ -13,3 +13,8 @@ timedatectl set-ntp 0
 Raspberry b+
 
 sudo update-rc.d -f ntp remove
+
+ dmesg|grep rtc
+
+dmesg|grep i2c
+
