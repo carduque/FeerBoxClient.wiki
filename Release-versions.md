@@ -1,10 +1,11 @@
-1.4
+1.4.1
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
 * Upgraded pi4j and diozero libraries
 * Start Client by maven
 * Upgraded sqlite3 jdbc driver
 * debounce to 0,7 sec
 * Poll for commands always at start even command register is disabled. Execute just one next command pending.
+* Don't send status when get internet to avoid errors with time forward or backward
 
 
 1.3.2
