@@ -7,6 +7,7 @@
 * Poll for commands always at start even command register is disabled. Execute just one next command pending.
 * Don't send status when get internet to avoid errors with time forward or backward
 * Changed prod log4j conf for Rolling every day and by size
+* CommandExecutorEnabled added on Status information
 
 
 1.3.2
