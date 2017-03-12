@@ -6,6 +6,7 @@
 * debounce to 0,7 sec
 * Poll for commands always at start even command register is disabled. Execute just one next command pending.
 * Don't send status when get internet to avoid errors with time forward or backward
+* Changed prod log4j conf for Rolling every day and by size
 
 
 1.3.2
