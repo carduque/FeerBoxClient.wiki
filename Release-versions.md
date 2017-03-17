@@ -1,4 +1,4 @@
-1.4.1
+1.4.2
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
 * Upgraded pi4j and diozero libraries
 * Start Client by maven
@@ -8,6 +8,7 @@
 * Don't send status when get internet to avoid errors with time forward or backward
 * Changed prod log4j conf for Rolling every day and by size
 * CommandExecutorEnabled added on Status information
+* ShowInternetError property added at runtime
 
 
 1.3.2
