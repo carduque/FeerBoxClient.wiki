@@ -9,6 +9,7 @@
 * Changed prod log4j conf for Rolling every day and by size
 * CommandExecutorEnabled added on Status information
 * ShowInternetError property added at runtime
+* Closing all connections on finally statements
 
 
 1.3.2
