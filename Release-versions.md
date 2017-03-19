@@ -1,4 +1,4 @@
-1.4.2
+1.4.4
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
 * Upgraded pi4j and diozero libraries
 * Start Client by maven
@@ -10,7 +10,7 @@
 * CommandExecutorEnabled time added on Status information
 * ShowInternetError property added at runtime
 * Closing all connections on finally statements
-
+* Led Power On
 
 1.3.2
 * Closing first connection
