@@ -1,3 +1,6 @@
+1.5
+* MAC upload register
+
 1.4.5
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
 * Upgraded pi4j and diozero libraries
