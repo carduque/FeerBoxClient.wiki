@@ -1,6 +1,8 @@
 1.5
 * MAC upload register
 * Upload information to server limited to 100 answers, 100 cleaningservices, 100 MACs per minute (order by id desc)
+* Button 4 send Status Information to server after 5 seconds of press
+* StatusRegister include countAnswerNotUpload
 
 1.4.5
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
