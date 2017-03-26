@@ -1,5 +1,6 @@
 1.5
 * MAC upload register
+* Upload information to server limited to 100 answers, 100 cleaningservices, 100 MACs per minute (order by id desc)
 
 1.4.5
 * Moved db  to /opt/FeerBoxClient/FeerBoxClient/db  
