@@ -1,3 +1,6 @@
+1.5.1
+* CounterPeople
+
 1.5
 * MAC upload register
 * Upload information to server limited to 100 answers, 100 cleaningservices, 100 MACs per minute (order by id desc)
