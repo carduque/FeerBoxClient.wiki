@@ -2,8 +2,8 @@ version 2.0----------------------
 !http://feerbox.com/images/instruccions-botons-GPIO.jpg!
 DistanceSensor:
 * VCC = 5v
-* TRIG = GPIO 08
-* ECHO = GPIO 07
+* TRIG = GPIO 07
+* ECHO = GPIO 08
 
 version 1.0 ----------------
 1. Soldar 4 cables a cada botón
