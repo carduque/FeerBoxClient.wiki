@@ -1,5 +1,6 @@
 1.5.1
 * CounterPeople
+* feerbox admin web
 
 1.5
 * MAC upload register
