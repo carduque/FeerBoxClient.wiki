@@ -2,6 +2,7 @@
 * CounterPeople not saving to DB
 * feerbox admin web during installation
 * counterPeople LCD test
+* CounterPeople debug mode
 
 1.5
 * MAC upload register
