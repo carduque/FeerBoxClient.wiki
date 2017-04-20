@@ -6,7 +6,7 @@ DistanceSensor:
 * ECHO = GPIO 08
 PIR:
 * VCC = 5v
-* GPIO 25
+* GPIO 21
 
 version 1.0 ----------------
 1. Soldar 4 cables a cada botón
