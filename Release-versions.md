@@ -1,8 +1,14 @@
+1.5.2
+* Send CounterPeople information to server
+
 1.5.1
 * CounterPeople not saving to DB
 * feerbox admin web during installation
 * counterPeople LCD test
 * CounterPeople debug mode
+* feerbox admin service always up
+* deploy and reboot from feerbox-admin
+* Change parameters from feerbox-admin
 
 1.5
 * MAC upload register
