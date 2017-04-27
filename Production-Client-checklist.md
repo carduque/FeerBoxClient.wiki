@@ -5,9 +5,9 @@
 * Check tail -f /opt/FeerBoxClient/FeerBoxClient/logs/macs.log
 * check time on client
 * check time stored in DB from answers  
-**  sqlite3 /opt/pi4j/examples/feerbox2.db "select * from Answers order by id desc limit 5;"
+**   sqlite3 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db "select * from Answers order by id desc limit 5;"
 * check sniffing MACS
-**  sqlite3 /opt/pi4j/examples/feerbox2.db "select * from MACS order by id desc limit 10;"
+**  sqlite3 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db "select * from MACS order by id desc limit 10;"
 * check code version
 * check wifi spot
 `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
