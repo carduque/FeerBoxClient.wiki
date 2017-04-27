@@ -1,5 +1,7 @@
 1.5.2
 * Send CounterPeople information to server
+* Counter People Viewer
+* apt-get install php5-sqlite
 
 1.5.1
 * CounterPeople not saving to DB
