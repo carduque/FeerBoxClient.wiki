@@ -3,6 +3,7 @@
 * Counter People Viewer
 * apt-get install php5-sqlite
 * lights when high push (not when down)
+* log by days as default
 
 1.5.1
 * CounterPeople not saving to DB
