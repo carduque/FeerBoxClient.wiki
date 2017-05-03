@@ -1,6 +1,7 @@
 1.5.3
 * lights when high push (not when down)
 * log by days as default
+* deploy and reboot from feerbox-admin fixed
 
 1.5.2
 * Send CounterPeople information to server
