@@ -21,3 +21,4 @@
 * tail /var/log/syslog -n 50
 * dmesg -l err,warn
 * Check timezone:  timedatectl 
+* feerbox admin is up and running
