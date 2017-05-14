@@ -1,3 +1,8 @@
+1.5.4
+* monit
+* Status is sending and storing CPU and Mem
+
+
 1.5.3
 * lights when high push (not when down)
 * log by days as default
