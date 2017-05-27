@@ -11,7 +11,8 @@ PIR:
 
 LASER:
 * VCC:5v
-* GPIO 12
+* LDR1 - GPIO 12  
+* LDR2 - GPIO 13  
 
 
 version 1.0 ----------------
