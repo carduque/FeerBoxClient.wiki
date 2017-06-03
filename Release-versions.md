@@ -1,6 +1,7 @@
 1.5.5
 * Button 1 will be updating scripts and retrieving and executing 1 command
 * LaserCounting
+* Less info on log about commandExecutor
 
 1.5.4
 * monit
