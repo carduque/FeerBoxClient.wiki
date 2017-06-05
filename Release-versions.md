@@ -3,6 +3,7 @@
 * LaserCounting
 * Less info on log about commandExecutor
 * Add AverageUptime and Uptime percentatge
+* AliveRegister by ping
 
 1.5.4
 * monit
