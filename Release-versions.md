@@ -5,6 +5,7 @@
 * Add AverageUptime and Uptime percentatge
 * AliveRegister by ping
 * tuptime
+* Move command output to ServerInformationRegister
 
 1.5.4
 * Status is sending and storing CPU and Mem
