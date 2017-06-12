@@ -15,3 +15,6 @@ sudo ntpdate-debian
 sudo hwclock -w  
 sudo hwclock -r  
 date  
+
+
+sudo systemctl start systemd-timesyncd  
