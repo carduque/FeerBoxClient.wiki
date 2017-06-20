@@ -6,6 +6,7 @@
 * AliveRegister by ping
 * tuptime
 * Move command output to ServerInformationRegister
+* Upload to Internet (x/y)
 
 1.5.4
 * Status is sending and storing CPU and Mem
