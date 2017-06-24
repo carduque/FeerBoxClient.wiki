@@ -6,7 +6,9 @@
 * AliveRegister by ping
 * tuptime
 * Move command output to ServerInformationRegister
-* Upload to Internet (x/y)
+* Upload answers to Internet (x/y)
+* write client version to file, so admin can take it.
+* bug fixed on ctb about cleaners to be deleted
 
 1.5.4
 * Status is sending and storing CPU and Mem
