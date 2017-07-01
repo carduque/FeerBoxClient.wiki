@@ -9,6 +9,7 @@
 * Upload answers to Internet (x/y)
 * write client version to file, so admin can take it.
 * bug fixed on ctb about cleaners to be deleted
+* Fixed bug starting laser
 
 1.5.4
 * Status is sending and storing CPU and Mem
