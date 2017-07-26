@@ -2,6 +2,7 @@
 * Bulky updates on counterpoeple
 * Timeout on bulky to 600 seg
 * Counter People Bulky disabled
+* Clean data on counterpeople script
 
 1.5.5
 * Button 1 will be updating scripts and retrieving and executing 1 command
