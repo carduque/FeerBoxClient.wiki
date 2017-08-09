@@ -1,3 +1,7 @@
+1.5.7
+* Alerts
+* 
+
 1.5.6
 * Bulky updates on counterpoeple
 * Timeout on bulky to 600 seg
