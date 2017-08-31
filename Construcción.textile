@@ -14,6 +14,10 @@ LASER:
 * LDR1 - GPIO 12  
 * LDR2 - GPIO 13  
 
+TEMPERATURE and HUMIDITY:
+* Red : 3.3v
+* Black : GND
+* Yellow: GPIO 25
 
 version 1.0 ----------------
 1. Soldar 4 cables a cada botón
