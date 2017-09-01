@@ -1,6 +1,6 @@
 1.5.7
 * Alerts
-* 
+* Temperature and humidity sensor on port 25
 
 1.5.6
 * Bulky updates on counterpoeple
