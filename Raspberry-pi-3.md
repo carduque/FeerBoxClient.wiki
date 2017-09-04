@@ -85,7 +85,7 @@ sudo nano /etc/init.d/feerbox.sh
 
 9. sudo mkdir /opt/FeerBoxClient
 
-10. sudo git clone git clone https://github.com/carduque/FeerBoxClient.git
+10. sudo git clone https://github.com/carduque/FeerBoxClient.git
 
 11. cd /opt/FeerBoxClient/FeerBoxClient/scripts
 
