@@ -95,6 +95,8 @@ sudo nano /etc/init.d/feerbox.sh
 
 15. sudo mkdir /opt/FeerBoxClient/FeerBoxClient/logs
 
+15a. sudo mkdir /opt/FeerBoxClient/FeerBoxClient/config
+
 16. sudo mkdir /opt/FeerBoxClient/FeerBoxClient/db
 
 17. sudo sqlite3 /opt/FeerBoxClient/FeerBoxClient/db/feerboxclient.db ""
