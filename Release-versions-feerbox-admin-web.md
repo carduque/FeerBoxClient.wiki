@@ -4,6 +4,7 @@ Version 1.2
 * Laser log
 * Counter people export
 * fixed bug on admin config.properties
+* Counter people export from first day of last month
 
 Version 1.1
 * deploy and reboot
