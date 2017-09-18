@@ -1,6 +1,7 @@
-1.5.7
+1.5.7.2
 * Alerts
 * Temperature and humidity sensor on port 25
+* PauseBetweenMesuraments for counterpeople on PIR
 
 1.5.6
 * Bulky updates on counterpoeple
