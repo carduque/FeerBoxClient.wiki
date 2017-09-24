@@ -3,6 +3,7 @@
 * Temperature and humidity sensor on port 25
 * PauseBetweenMesuraments for counterpeople on PIR
 * Change parameter .sh
+* Cat network config.sh
 
 1.5.6
 * Bulky updates on counterpoeple
