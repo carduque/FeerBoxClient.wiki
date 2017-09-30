@@ -1,9 +1,10 @@
-1.5.7.2
+1.5.7.3
 * Alerts
 * Temperature and humidity sensor on port 25
 * PauseBetweenMesuraments for counterpeople on PIR
 * Change parameter .sh
 * Cat network config.sh
+* VNC enable script
 
 1.5.6
 * Bulky updates on counterpoeple
