@@ -26,3 +26,5 @@ By command line:
 3.  ./enabling-vnc.sh
 4. open VNC client on laptop/mobile (https://www.realvnc.com/en/connect/download/viewer/)
 5. type IP of feerbox device
+
+**It is preferible to reboot device when you finish your access by VNC, so service is disabled again (less MEM and CPU used)**
