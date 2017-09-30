@@ -5,6 +5,7 @@ Version 1.2
 * Counter people export
 * fixed bug on admin config.properties
 * Counter people export from first day of last month
+* vnc enable access
 
 Version 1.1
 * deploy and reboot
