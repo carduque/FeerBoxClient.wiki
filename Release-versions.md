@@ -1,4 +1,4 @@
-1.5.7.3
+1.5.7
 * Alerts
 * Temperature and humidity sensor on port 25
 * PauseBetweenMesuraments for counterpeople on PIR
