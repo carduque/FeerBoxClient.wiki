@@ -5,6 +5,7 @@
 * Change parameter .sh
 * Cat network config.sh
 * VNC enable script
+* NFC Improvements (get rid of 6300)
 
 1.5.6
 * Bulky updates on counterpoeple
