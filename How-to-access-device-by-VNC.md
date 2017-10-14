@@ -7,6 +7,7 @@ By web-admin:
 2. go to System maintenance menu, "Enable VNC access"
 3. open VNC client on laptop/mobile (https://www.realvnc.com/en/connect/download/viewer/)
 4. type IP of feerbox device (the one you are accessing by URL)
+5. Entra user: pi and password: raspberry 
 
 By dashboard:
 1. go to dashboard http://dashboard.feerbox.com
@@ -18,6 +19,7 @@ By dashboard:
 7. Device automatically will check for commands to execute at start
 8. open VNC client on laptop/mobile (https://www.realvnc.com/en/connect/download/viewer/)
 9. type IP of feerbox device
+10. Entra user: pi and password: raspberry
 
 
 By command line:
@@ -26,5 +28,6 @@ By command line:
 3.  ./enabling-vnc.sh
 4. open VNC client on laptop/mobile (https://www.realvnc.com/en/connect/download/viewer/)
 5. type IP of feerbox device
+6. Entra user: pi and password: raspberry
 
 **It is preferible to reboot device when you finish your access by VNC, so service is disabled again (less MEM and CPU used)**
