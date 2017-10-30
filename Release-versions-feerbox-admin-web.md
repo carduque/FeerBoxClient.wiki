@@ -1,4 +1,9 @@
-Version 1.2
+Version 1.2.5
+* Install php5_sqlite from scratch
+* Counter people DB viewer with direction
+* Counter people Export from all types of counter people sensor (no filter)
+
+Version 1.2.4.7
 * Counter of any type
 * System Maintenance: Force hardware clock update 
 * Laser log
