@@ -2,6 +2,7 @@ Version 1.2.5
 * Install php5_sqlite from scratch
 * Counter people DB viewer with direction
 * Counter people Export from all types of counter people sensor (no filter)
+* feerbox version on header
 
 Version 1.2.4.7
 * Counter of any type
