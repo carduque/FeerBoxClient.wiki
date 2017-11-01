@@ -1,3 +1,7 @@
+1.5.8
+* Send status when passed from no internet to internet access
+
+
 1.5.7
 * Alerts
 * Temperature and humidity sensor on port 25
