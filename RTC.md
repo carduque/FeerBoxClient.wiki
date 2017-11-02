@@ -6,3 +6,5 @@ compensated   crystal   oscillator   (TCXO)   and   crystal.
 Datasheet: https://datasheets.maximintegrated.com/en/ds/DS3231.pdf
 
 crec que el SQW va al GPIO14 (TXD0)?   
+
+http://wiki.sunfounder.cc/index.php?title=DS3231_Real_Time_Clock_Module_for_Raspberry_Pi
