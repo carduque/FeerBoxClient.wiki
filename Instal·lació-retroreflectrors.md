@@ -1,5 +1,15 @@
 Instal·lació retroreflectrors
 
+El sistemes reflex l'emissor i el receptor estan situats a la mateixa caixa. En absència de de un objecte que bloquegi   el feix de llum un reflector retorna el feix del emissor cap al receptor. Els reflectors es realitzen amb una gran quantitat de triedres trirectangles de reflexió total, aquest tenen la funció de retornar el feix de llum incident amb la mateixa direcció de on ve. Així fan que la llum emesa pel emissor torni al receptor. 
+La detecció es produeix quant el objecte detectat bloqueja el feix entre el receptor i l'emissor. Per això s'ha de tenir compte amb els objectes reflectants per evitat problemes amb aquests objectes es fan servir sistemes de llum polaritzada. 
+La distancia de nominal de un detector fotoelèctric és de l'ordre de dos cops inferior a un de barrera. 
+
+El reflector:
+Ha de ser més patit que l'objecte a detectar. Les distancies de detecció tenen es donen per una mida concreta del reflector. Segons les proves realitzades les distancies de detecció augmenten amb reflectors més grans i millor amb reflectors amb el costat més llarg en horitzontal. Es pot fer servir reflectors més petits per detectar objectes més reduïts, però la distancia de detecció disminueix. 
+Si es vol una bona detcció a la zona pròxima (o a 10% distancia nominal) i reduir la zona cega són millors els triedres grans.
+L'angle de desviació del reflector no ha de ser més gran de 10º respecte a la perpendicular de l'emissor.
+
+
 El nivell NIVEL LASER LZR3 BLACK & DECKER te una desviació respecte al nivell mòbil de 4-5graus!
 La distancia a llocs poc il·luminats és de 12-15m, depèn molt de la intensitat de la llum, però el làser es veu molt millor al reflexa del reflector.
 Un procediment per apuntar sensors pot ser:
