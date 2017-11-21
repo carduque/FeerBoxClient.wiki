@@ -43,3 +43,33 @@ Positivitat de fer servir detectors de barrera de llarga distancia 100-300m:
     empresa automatismes amb detectors de barrera de llarga distancia a baix cost!!!
     http://alsidoor-automatismos.com/27-fotocelulas-de-seguridad-para-puertas-de-garaje
     http://www.archiexpo.es/prod/erreka/product-51046-193527.html
+
+Empresa amb molts accessoris sensors, suports! :
+http://www.sensopart.com/jdownloads/Gesamtkatalog/Sensor-Accessories.pdf
+
+Model de Suport per laser apuntat:
+http://www.sensopart.com/images/sensors/product/15300059.png
+http://www.sensopart.com/en/products/accessories/standard-sensors/mounting-components/ma-18-a.html
+http://uk.farnell.com/schneider-electric/xszb118/bracket-sensor-for-m18/dp/1974052
+http://www.thefabricator.com/article/testingmeasuring/electronic-sensors-augment-error-proofing-quality-control-programs
+
+Suport rotula M18 Omron 7€:
+http://www.newark.com/omron-industrial-automation/y92eb18/mounting-bracket-18mm-sensors/dp/38B1375
+http://www.newark.com/banner-engineering/smb18sf/sensor-mounting-bracket/dp/02H7580?MER=bn_level5_5NP_EngagementRecSingleItem_1
+http://www.farnell.com/datasheets/1558182.pdf?_ga=2.239724551.586181468.1511282046-854965751.1509017377
+http://uk.rs-online.com/web/p/sensor-mounting-fixing-accessories/9055116/
+
+Suport dos eixos M18 metall 15€:
+http://www.hyperton.com/p/357-M18-Sensor-mounting-bracket.aspx
+
+conversor M18 amb encapsulat quadrat:
+http://www.seltec.co.uk/products/details/8363.html
+
+Mida normals encapsulat quadrat:
+https://us.misumi-ec.com/vona2/detail/110300225430/
+
+
+barrera encastrar fotoelectrica:
+https://www.alibaba.com/product-detail/Flush-Mount-In-Wall-Photoelectric-Beam_60649749285.html
+
+
