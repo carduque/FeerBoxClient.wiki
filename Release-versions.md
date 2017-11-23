@@ -1,6 +1,7 @@
 1.5.8
 * Send status when passed from no internet to internet access
 * laser_sensor_threshold new parameter
+* Syslog backup script
 
 
 1.5.7
