@@ -2,6 +2,7 @@
 * Send status when passed from no internet to internet access
 * laser_sensor_threshold new parameter
 * Syslog backup script
+* Scan wifi script
 
 
 1.5.7
