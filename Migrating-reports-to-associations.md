@@ -6,4 +6,6 @@
 
 2. google.visualization.events.addListener(chart${hour}, 'ready', AddNamespace_chart${hour});
 
+3. Adjust size of chart to A4 for PDF
+
 3. In AssociationService create meta+"report name"
