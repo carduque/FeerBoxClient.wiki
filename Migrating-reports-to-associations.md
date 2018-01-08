@@ -1,4 +1,4 @@
-1. function AddNamespace_chart${hour}(){
+1. **function** AddNamespace_chart${hour}(){
 		  var svg = jQuery('#WeatherAverageByDayByHourchart_div_${hour} svg');
 		  svg.attr("xmlns", "http://www.w3.org/2000/svg");
 		  svg.css('overflow','visible');
