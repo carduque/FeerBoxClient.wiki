@@ -1,3 +1,8 @@
+Version 2.0
+* Merged with Raspap baseline: wifi issues
+* Added distance on counterpeople export
+
+
 Version 1.2.5
 * Install php5_sqlite from scratch
 * Counter people DB viewer with direction
