@@ -1,6 +1,7 @@
 1.5.9
 * Bulky update by default on counterpeople
 * Drop table script
+* CreateTables without boolean attributes
 
 1.5.8
 * Send status when passed from no internet to internet access
