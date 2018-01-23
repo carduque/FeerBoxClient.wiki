@@ -13,3 +13,8 @@ https://www.amazon.es/KPS-702200066-Terminales-Preaislados-Totalmente/dp/B01MTOD
 - 2 de 6,3mm per el led, han de ser: hembra acodats de colze i pre-aïllats:
 Semblant a aquest però PREAÏLLAT!!! (ja el trobarem)  https://www.amazon.es/dp/B01EA7OATK
 
+23-1.2018
+Ara hem comprat a Farnell:
+- "Crimp terminal, famale 4,8x0 (codi 2-520182-2)
+- "Crimp terminal, famale 6,35x0 (codi 2-520405-2) ** AQUEST HAURIEN DE SER ACODATS!** sinó a les caixes petites no hi caven.
+Son d'alumini i amb les alicates a vegades es tallen al grimpar-los.
