@@ -1,6 +1,7 @@
 Version 2.0
 * Merged with Raspap baseline: wifi issues
 * Added distance on counterpeople export
+* Added weathersensor table to the database viewer.
 
 
 Version 1.2.5
