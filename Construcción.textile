@@ -1,23 +1,45 @@
 version 2.0----------------------
 !http://feerbox.com/images/instruccions-botons-GPIO.jpg!
-DistanceSensor:
-* VCC = 5v
-* TRIG = GPIO 08
-* ECHO = GPIO 07
+
+LED POWER:
+* Vcc : 3,3Vcc  Pin# 17
+* GND :   Pin# 20
+
+RTC:
+* SCL : GPIO 02 
+* SDA : GPIO 03
+* VCC : GPIO 3,3V  Pin# 01
+* GND :  Pin# 06
+
+LCD:
+* GND :  Pin# 06 o 30
+* VCC : GPIO 5V  Pin# 04
+* SDA : GPIO 03
+* SCL : GPIO 02 
 
 PIR:
-* VCC = 5v
-* GPIO 21  
+* VCC : 5v
+* OUT : GPIO 21 
+* GND : Ground
 
-LASER:
-* VCC:5v
-* LDR1 - GPIO 12  
-* LDR2 - GPIO 13  
+DOUBLE DIRECTION:
+* OUT1 : GPIO 12 
+* OUT2 : GPIO 13
 
 TEMPERATURE and HUMIDITY:
-* Red : 3.3v
+* Red   : 3.3v (a 5,5Vcc)
 * Black : GND
 * Yellow: GPIO 25
+
+LASER:
+* VCC  : 5v
+* LDR1 : GPIO 12  
+* LDR2 : GPIO 13  
+
+DistanceSensor:
+* VCC  :  5v
+* TRIG :  GPIO 08
+* ECHO :  GPIO 07
 
 version 1.0 ----------------
 1. Soldar 4 cables a cada botón
