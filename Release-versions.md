@@ -2,6 +2,8 @@
 * Bulky update by default on counterpeople
 * Drop table script
 * CreateTables without boolean attributes
+* Disable alerts
+* Restarting every day at 3 am
 
 1.5.8
 * Send status when passed from no internet to internet access
