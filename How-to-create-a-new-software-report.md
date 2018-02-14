@@ -7,3 +7,10 @@
 * ReportData has 2 values:
 ** name: name is used to render FTL page like name+".ftl". This name is also used to look up variable on FTL. You should use name as you stated on step 1 on field templatename (without FTL extension).
 ** value: object with data to be displayed. Structured of this obejct can be any.
+
+3. Create freemarker template stated in step 1
+* Create it on src/main/resources/spark/template/freemarker/reporting
+* Always start with a FTL comment, including the name of the template
+* DIV id and javascript function name have to follow naming convention: XXX_id and drawXXX()
+* Be sure chart is looking good as PDF: sizes
+
