@@ -11,6 +11,10 @@
 3. Create freemarker template stated in step 1
 * Create it on src/main/resources/spark/template/freemarker/reporting
 * Always start with a FTL comment, including the name of the template
-* DIV id and javascript function name have to follow naming convention: XXX_id and drawXXX()
+* DIV id and javascript function name have to follow naming convention: XXX_id and drawChartXXX()
+* Change name in callback method
 * Be sure chart is looking good as PDF: sizes
+
+4. Open AssociationService and create meta method stated in step 1
+* Loop from events and sum results to generate the meta report
 
