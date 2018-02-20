@@ -21,4 +21,12 @@
 * led_power_on: (true/false), Enable led always on if system is running
 * mac_upload_enabled: (true/false), Allow device to upload stored MACs to dashboard
 * counter_people_enabled: (true/false), Allow device to start thread to listen from counter people sensor
-* 
+* counter_people_min_threshold: (in minutes), For distance sensor counter people, min distance to count a person passed
+* counter_people_max_threshold: (in minutes), For distance sensor counter people, max distance to count entry is free
+* counter_people_pause_between_mesurements: (in miliseconds), minimal time between 2 mesures for counter people
+* counter_people_lcd_enabled: (true/false), Allow device to show number of people counted by counterpeople on LCD
+* counter_people_laser: (true/false), Allow device to read sensor connected to GPIO for laser. Those counted people saved as a laser.
+* counter_people_distancesensor: (true/false), Allow device to read people from distance sensor counterpeople.
+* counter_people_debug_mode: (true/false), Add debug information in logs to read people from distance sensor counterpeople.
+* monitoring_alerts: (true/false), Allow device to synchronize with dashboard about alers (not implemented yet).
+* laser_sensor_threshold: (in seconds), time estimated between laser sensors.
