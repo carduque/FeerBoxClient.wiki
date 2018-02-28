@@ -37,9 +37,7 @@ LASER:
 * LDR2 : GPIO 13  
 
 DistanceSensor:
-* VCC  :  5v
-* TRIG :  GPIO 08
-* ECHO :  GPIO 07
+* Deprecated
 
 version 1.0 ----------------
 1. Soldar 4 cables a cada botón
