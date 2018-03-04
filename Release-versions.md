@@ -1,3 +1,6 @@
+1.6.0
+* 6 and 7 Botons implemented
+
 1.5.9
 * Bulky update by default on counterpeople
 * Dataplicity script
