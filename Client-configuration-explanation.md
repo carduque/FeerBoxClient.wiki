@@ -30,3 +30,4 @@
 * counter_people_debug_mode: (true/false), Add debug information in logs to read people from distance sensor counterpeople.
 * monitoring_alerts: (true/false), Allow device to synchronize with dashboard about alers (not implemented yet).
 * laser_sensor_threshold: (in seconds), time estimated between laser sensors.
+* monitoring_internet: (true/false), Allow device to write an entry in a different log about internet connection. Not use in production.
