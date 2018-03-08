@@ -1,1 +1,0 @@
-* GIT: http://tombatossals.github.io/git-puesto-en-practica/trabajando-en-equipo/#1
